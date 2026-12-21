@@ -1,0 +1,15 @@
+# Dépendances
+node_modules/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Build
+dist/
+dev-dist/
+
+# Logs / OS
+*.log
+.DS_Store
